@@ -58,6 +58,19 @@ export const site = {
 
   /** Enlace directo al formulario de reseña de Google (Perfil de Empresa). */
   enlaceResena: 'https://g.page/r/Ce4OITvQ4rHjEBM/review',
+  /**
+   * Titular de la web para el aviso legal y la privacidad (LSSI art. 10 y
+   * RGPD art. 13). Rellenar con los datos que confirme Emilio: si es
+   * autónomo, su nombre completo y DNI; si es sociedad, razón social, CIF y
+   * datos del Registro Mercantil. Vacío = la página avisa de que falta.
+   */
+  titular: {
+    nombre: '',
+    nif: '',
+    domicilio: '',
+    registro: '', // solo si es sociedad: «Registro Mercantil de Granada, tomo…, folio…, hoja…»
+  },
+
   /** El Perfil de Empresa en Google (mismo enlace, sin /review). */
   perfilGoogle: 'https://g.page/r/Ce4OITvQ4rHjEBM',
 

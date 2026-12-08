@@ -46,6 +46,12 @@ export function SiteFooter() {
           <Link href="/contacto" className="hover:text-titulo">
             Contacto
           </Link>
+          <Link href="/aviso-legal" className="hover:text-titulo">
+            Aviso legal
+          </Link>
+          <Link href="/privacidad" className="hover:text-titulo">
+            Privacidad
+          </Link>
           <Link href="/cookies" className="hover:text-titulo">
             Cookies
           </Link>
