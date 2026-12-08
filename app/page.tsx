@@ -4,6 +4,7 @@ import { site, whatsappUrl } from '@/lib/site';
 import { SERVICIOS } from '@/content/servicios';
 import { AntesDespues } from '@/components/inicio/antes-despues';
 import { Carrusel } from '@/components/inicio/carrusel';
+import { Resenas } from '@/components/inicio/resenas';
 
 const VENTAJAS = [
   {
@@ -322,6 +323,8 @@ export default function PaginaInicio() {
       </section>
 
       <AntesDespues />
+
+      <Resenas />
 
       <section id="preguntas" className="border-t border-titulo/10">
         <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6">
