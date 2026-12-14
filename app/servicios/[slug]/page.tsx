@@ -110,6 +110,18 @@ export default async function PaginaServicio({ params }: Props) {
           ))}
         </ul>
 
+        {'secciones' in servicio &&
+          servicio.secciones.map((seccion) => (
+            <div key={seccion.titulo} className="mt-12 max-w-3xl">
+              <h2 className="text-2xl font-semibold text-titulo sm:text-3xl">{seccion.titulo}</h2>
+              {seccion.parrafos.map((parrafo) => (
+                <p key={parrafo} className="mt-4 leading-relaxed text-texto">
+                  {parrafo}
+                </p>
+              ))}
+            </div>
+          ))}
+
         <div className="mt-12 rounded-lg border border-texto/10 p-8">
           <h2 className="text-xl font-semibold text-titulo">Dónde trabajamos</h2>
           <p className="mt-2 text-texto/70">

@@ -38,9 +38,11 @@ export const SERVICIOS = [
     nombre: 'Pintura interior y exterior',
     resumen:
       'Pintamos interiores y exteriores con materiales de calidad y acabados impecables.',
-    titulo: 'Pintura de interiores y fachadas en Granada',
+    // Fachadas delante: Search Console (14/12/2026) muestra impresiones de
+    // "pintura de fachadas en granada" en la posición 47.
+    titulo: 'Pintura de fachadas e interiores en Granada',
     descripcion:
-      'Pintor en Granada para pisos, casas, fachadas y locales. Protegemos muebles y suelos, usamos pintura de calidad y dejamos todo limpio.',
+      'Pintura de fachadas e interiores en Granada: casas, pisos, comunidades y locales. Preparamos y reparamos la superficie, usamos pintura de calidad y dejamos todo limpio.',
     intro: [
       'Pintamos pisos, casas, comunidades y locales en Granada y alrededores: desde una habitación hasta la fachada entera.',
       'Antes de empezar protegemos suelos y muebles, preparamos bien las paredes y elegimos contigo el color y el tipo de pintura. Al terminar recogemos y limpiamos, para que solo notes el cambio.',
@@ -53,6 +55,23 @@ export const SERVICIOS = [
       'Limpieza completa al terminar',
     ],
     foto: { archivo: 'exterior-villa.jpg', alt: 'Fachada de una vivienda pintada por Pinturas Emilio' },
+    // Lo que se cuenta aquí sale de las reseñas de Google (comunidades,
+    // humedades, moho del torreón, horarios), no de la plantilla.
+    secciones: [
+      {
+        titulo: 'Pintura de fachadas en Granada',
+        parrafos: [
+          'La fachada es lo primero que se ve de una casa y lo que más sufre: sol, lluvia y cambios de temperatura. Antes de pintar la revisamos, quitamos la suciedad y la pintura suelta, y reparamos grietas y desconchones para que la pintura agarre y dure.',
+          'Si hay manchas de humedad o moho, las tratamos antes de pintar en lugar de taparlas, porque si no vuelven a salir. Usamos pintura de exterior de calidad, pensada para aguantar a la intemperie.',
+        ],
+      },
+      {
+        titulo: 'Casas, chalets y comunidades de vecinos',
+        parrafos: [
+          'Pintamos fachadas, patios y muros de casas y chalets, y también comunidades de vecinos: portales, escaleras y fachadas comunes. En las comunidades cumplimos los horarios acordados y dejamos las zonas de paso recogidas cada día.',
+        ],
+      },
+    ],
   },
   {
     slug: 'enmasillado-alisado-y-acabados',
