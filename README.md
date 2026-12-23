@@ -4,12 +4,6 @@ Web de un pintor profesional de Granada y su área metropolitana, pensada para c
 
 **Web:** [www.pinturasgranadaemilio.es](https://www.pinturasgranadaemilio.es)
 
-<p>
-  <img src="docs/capturas/escritorio.webp" alt="Portada de Pinturas Emilio en escritorio" width="560">
-  <img src="docs/capturas/movil-portada.webp" alt="Portada en el móvil" width="200">
-  <img src="docs/capturas/movil-servicio.webp" alt="Página de un servicio en el móvil" width="200">
-</p>
-
 ## Qué hace
 
 El problema: el negocio tenía una web de plantilla genérica de WordPress, sin páginas pensadas para las búsquedas locales ni forma de saber de dónde llegaban los contactos.
